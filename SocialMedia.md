@@ -1,4 +1,4 @@
-* [Github](https://github.com/ShepherdMapleSyrupFestivalMi) [Join](https://github.com/ShepherdMapleSyrupFestivalMi)
+* [Github](https://github.com/ShepherdMapleSyrupFestivalMi) | [Join](https://github.com/ShepherdMapleSyrupFestivalMi)
 * [Freshdesk](https://shepherdmaplesyrupfesthelp.freshdesk.com)
 * [Google Groups](https://groups.google.com/d/forum/smsfpr)
 * Discord
