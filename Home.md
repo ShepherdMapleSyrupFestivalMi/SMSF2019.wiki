@@ -1,0 +1,3 @@
+Welcome to the SMSF2019 wiki!
+
+* Online Assets
