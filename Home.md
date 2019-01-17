@@ -4,3 +4,7 @@
 
 * [Social Media](SocialMedia)
 * [Website](Website)
+
+## Outreach/Customer Support
+* [Freshdesk](https://shepherdmaplesyrupfesthelp.freshdesk.com)
+* [FreshdeskAgents](FreshdeskAgents)
