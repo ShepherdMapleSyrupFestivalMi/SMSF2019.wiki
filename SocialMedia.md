@@ -2,3 +2,4 @@
 * [Freshdesk](https://shepherdmaplesyrupfesthelp.freshdesk.com)
 * [Google Groups](https://groups.google.com/d/forum/smsfpr)
 * Discord
+* [Facebook](Facebook)
