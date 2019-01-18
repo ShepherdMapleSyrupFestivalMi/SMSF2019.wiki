@@ -12,6 +12,7 @@ Can send messages and publish as the Page, respond to and delete comments on the
 * Diane Courter
 * Shannon Wilcox
 * Patti Sandel
+* Emily Bryant Torres
 
 ### Moderator
 Can send messages as the Page, respond to and delete comments on the Page, create ads, see which admin created a post or comment, view insights and respond to Instagram comments from the Page.
