@@ -3,7 +3,7 @@
 
 ## Resources
 
-* [PR Committee Members](PRCommitteeMembers)
+* [PR Committee Members](https://docs.google.com/spreadsheets/d/1RDldr5kb_lXtSpVKygNeFGKNyCioXBoA9gKU_zfod7A/edit?usp=sharing)
 ## Online Assets
 
 * [Social Media](SocialMedia)
