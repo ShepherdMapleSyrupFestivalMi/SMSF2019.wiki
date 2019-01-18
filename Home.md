@@ -1,5 +1,9 @@
 # Welcome to the SMSF2019 wiki!
 
+
+## Resources
+
+* [PR Committee Members](PR Committee Members)
 ## Online Assets
 
 * [Social Media](SocialMedia)
