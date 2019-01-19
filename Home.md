@@ -1,5 +1,8 @@
 # Welcome to the SMSF2019 wiki!
 
+## Events
+
+* [Flea Market](FleaMarket)
 
 ## Resources
 
