@@ -3,3 +3,4 @@
 * [Google Groups](https://groups.google.com/d/forum/smsfpr)
 * Discord
 * [Facebook](Facebook)
+* [Twitter](http://www.twitter.com/smsfmi)
